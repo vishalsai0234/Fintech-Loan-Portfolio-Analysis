@@ -53,10 +53,16 @@ Fintech-Loan-Portfolio-Analysis/
 ## 🖼️ Dashboard Preview
 
 ### Overview Dashboard
-![Overview Dashboard](Dashboard_Screenshots/Overview.png)
+![Overview Dashboard](<img width="602" height="337" alt="Overview" src="https://github.com/user-attachments/assets/4c5c4279-8d7e-4741-9ced-d2851ca5b848" />
+)
 
 ### Risk Analysis Dashboard
-![Risk Analysis Dashboard](Dashboard_Screenshots/Risk_Analysis.png)
+![Risk Analysis Dashboard](<img width="601" height="336" alt="Risk_Analysis" src="https://github.com/user-attachments/assets/3c308ba6-7415-4df4-8b0d-3a54de1ddff2" />
+)
+
+### Monthly Loan Disbursement Trend
+![Monthly Loan Disbursement Trend](<img width="420" height="322" alt="Monthly_Loan_Disbursement_Trend" src="https://github.com/user-attachments/assets/a33821b7-b16e-4753-bd3a-e94f0f8c3bb0" />
+)
 
 ## 📂 Project Files
 - **PowerBI_Fintech_Dashboard.pbix** – Interactive Power BI dashboard file.
