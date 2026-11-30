@@ -7,13 +7,13 @@ An interactive Power BI dashboard that analyzes a **simulated 10,000-loan portfo
 ## 📸 Dashboard Preview
 
 ### Overview
-![Overview Dashboard](img src="Dashboard_Screenshots/Overview.png" alt="Overview Dashboard" width="700">)
+<img src="Dashboard_Screenshots/Overview.png" alt="Overview Dashboard" width="700">
 
 ### Risk Analysis
-![Risk Analysis Dashboard](Dashboard_Screenshots/Risk_Analysis.png)
+<img src="Dashboard_Screenshots/Risk_Analysis.png" alt="Risk Analysis Dashboard" width="700">
 
 ### Monthly Loan Disbursement Trend
-![Monthly Loan Disbursement Trend](Dashboard_Screenshots/Monthly_Loan_Disbursement_Trend.png)
+<img src="Dashboard_Screenshots/Monthly_Loan_Disbursement_Trend.png" alt="Monthly Loan Disbursement Trend" width="700">
 
 ## 🎯 Project Objectives
 - Analyze overall loan portfolio performance.
