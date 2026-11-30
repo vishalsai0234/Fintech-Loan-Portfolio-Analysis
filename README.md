@@ -1,39 +1,77 @@
 # Fintech Loan Portfolio Analysis | Power BI
 
-## Project Overview
-Developed an interactive Power BI dashboard to analyze a 10,000-record loan portfolio and evaluate loan performance, financial KPIs, and credit risk.
+## 📌 Project Overview
+An interactive Power BI dashboard developed to analyze a **10,000-record loan portfolio**, monitor financial KPIs, evaluate loan performance, and identify potential credit risks.
 
-## Objectives
+## 🎯 Project Objectives
 - Analyze overall loan portfolio performance.
-- Monitor NPA and overdue loans.
+- Monitor Non-Performing Assets (NPA) and overdue loans.
 - Identify credit risk across different credit bands.
 - Compare loan performance across products and states.
+- Track key financial indicators through interactive dashboards.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 - **Power BI** – Dashboard development and data visualization
 - **Power Query** – Data cleaning and transformation
-- **DAX** – KPI calculations and analytical measures
+- **DAX** – Calculated measures and KPI development
 
-## Dashboard Features
-- Overview Dashboard
-- Risk Analysis Dashboard
-- KPI cards and interactive slicers
-- Loan performance analysis by product, state, and credit band
-- NPA, overdue loan, and credit risk monitoring
+## 📊 Dashboard Features
 
-## Key Skills Demonstrated
-Data Cleaning | Data Transformation | DAX | Power BI | Data Visualization | Financial Analysis
+### 1. Overview Dashboard
+- Key financial KPI cards.
+- Loan portfolio performance analysis.
+- Interactive slicers and filters.
+- Monthly and yearly disbursement trends.
 
-## Project Files
-- `Dashboard.pbix` – Power BI project file
-- `Dashboard_Screenshots/` – Dashboard preview images
-- `Dataset/` – Dataset used for analysis
-- `PowerBI_Fintech_Dashboard.pptx` - Project presentation showcasing dashboard design, key insights, and analysis.
+### 2. Risk Analysis Dashboard
+- NPA and overdue loan monitoring.
+- Credit risk analysis across credit bands.
+- Loan performance comparison by product and state.
+- Interactive visualizations for risk assessment.
 
-## How to Use
-1. Download the `.pbix` file.
-2. Open it using Microsoft Power BI Desktop.
-3. Explore the dashboard using interactive filters and slicers.
+## 📁 Project Structure
 
-## Disclaimer
-This project is created for learning and portfolio demonstration purposes. The dataset should not be interpreted as actual financial or investment advice.
+```text
+Fintech-Loan-Portfolio-Analysis/
+│
+├── README.md
+│
+├── Dashboard/
+│   └── PowerBI_Fintech_Dashboard.pbix
+│
+├── Dashboard_Screenshots/
+│   ├── Overview.png
+│   ├── Risk_Analysis.png
+│   └── Disbursed_Amount_by_Month_and_Year.png
+│
+├── Dataset/
+│   └── loan_dataset.csv
+│
+└── PowerBI_Fintech_Dashboard.pptx
+```
+
+## 🖼️ Dashboard Preview
+
+### Overview Dashboard
+![Overview Dashboard](Dashboard_Screenshots/Overview.png)
+
+### Risk Analysis Dashboard
+![Risk Analysis Dashboard](Dashboard_Screenshots/Risk_Analysis.png)
+
+## 📂 Project Files
+- **PowerBI_Fintech_Dashboard.pbix** – Interactive Power BI dashboard file.
+- **PowerBI_Fintech_Dashboard.pptx** – Project presentation showcasing dashboard design and analysis.
+- **Dataset/** – Dataset used for the analysis.
+- **Dashboard_Screenshots/** – Dashboard previews and visualizations.
+
+## 🚀 How to Use
+1. Clone or download this repository.
+2. Navigate to the `Dashboard` folder.
+3. Download and open the `.pbix` file using Microsoft Power BI Desktop.
+4. Explore the dashboards using interactive slicers and filters.
+
+## 💡 Key Skills Demonstrated
+Power BI | Power Query | DAX | Data Cleaning | Data Transformation | Data Visualization | Financial Analysis | Dashboard Development
+
+## ⚠️ Disclaimer
+This project is developed for educational and portfolio demonstration purposes. The analysis is intended to demonstrate data analytics and visualization skills and should not be considered financial or investment advice.
