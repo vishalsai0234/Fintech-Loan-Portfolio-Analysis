@@ -27,7 +27,8 @@ Data Cleaning | Data Transformation | DAX | Power BI | Data Visualization | Fina
 ## Project Files
 - `Dashboard.pbix` – Power BI project file
 - `Dashboard_Screenshots/` – Dashboard preview images
-- `Dataset/` – Dataset used for analysis (if permitted to share)
+- `Dataset/` – Dataset used for analysis
+- `PowerBI_Fintech_Dashboard.pptx` - Project presentation showcasing dashboard design, key insights, and analysis.
 
 ## How to Use
 1. Download the `.pbix` file.
