@@ -50,18 +50,6 @@ Fintech-Loan-Portfolio-Analysis/
 └── PowerBI_Fintech_Dashboard.pptx
 ```
 
-## 🖼️ Dashboard Preview
-
-### Overview Dashboard
-![Overview Dashboard](Dashboard_Screenshots/Monthly_Loan_Disbursement_Trend.png)
-
-### Risk Analysis Dashboard
-![Risk Analysis Dashboard](<img width="601" height="336" alt="Risk_Analysis" src="https://github.com/user-attachments/assets/61b2cad3-5b81-4cb8-9d88-545af2af729a" />
-)
-
-### Monthly Loan Disbursement Trend
-![Monthly Loan Disbursement Trend](Dashboard_Screenshots/Monthly_Loan_Disbursement_Trend.png)
-
 ## 📂 Project Files
 - **PowerBI_Fintech_Dashboard.pbix** – Interactive Power BI dashboard file.
 - **PowerBI_Fintech_Dashboard.pptx** – Project presentation showcasing dashboard design and analysis.
