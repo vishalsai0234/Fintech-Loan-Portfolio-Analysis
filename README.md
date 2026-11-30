@@ -101,10 +101,10 @@ Fintech-Loan-Portfolio-Analysis/
 ├── Dashboard_Screenshots/
 │   ├── Overview.png
 │   ├── Risk_Analysis.png
-│   └── Disbursed_Amount_by_Month_and_Year.png
+│   └── Monthly_Loan_Disbursement_Trend.png
 │
 ├── Dataset/
-│   └── loan_dataset.csv
+│   └── simulated_bajaj_style_loan_dataset.csv
 │
 └── PowerBI_Fintech_Dashboard.pptx
 ```
