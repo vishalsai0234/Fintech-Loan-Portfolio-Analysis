@@ -7,7 +7,7 @@ An interactive Power BI dashboard that analyzes a **simulated 10,000-loan portfo
 ## 📸 Dashboard Preview
 
 ### Overview
-![Overview Dashboard](Dashboard_Screenshots/Overview.png)
+![Overview Dashboard](img src="Dashboard_Screenshots/Overview.png" alt="Overview Dashboard" width="700">)
 
 ### Risk Analysis
 ![Risk Analysis Dashboard](Dashboard_Screenshots/Risk_Analysis.png)
