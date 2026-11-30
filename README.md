@@ -106,7 +106,7 @@ Fintech-Loan-Portfolio-Analysis/
 ├── Dataset/
 │   └── simulated_bajaj_style_loan_dataset.csv
 │
-└── PowerBI_Fintech_Dashboard.pptx
+└── PowerBI_Fintech_Dashboard.pdf
 ```
 
 ## 🚀 How to Use
